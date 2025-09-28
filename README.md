@@ -1,7 +1,7 @@
-Calculadora de Propina 🧮
+Calculadora de Propina 🧮 \
 Una calculadora de propinas moderna y responsive construida con React, Vite y Tailwind CSS que te permite gestionar órdenes, calcular totales y determinar el porcentaje de propina correspondiente.
 
-✨ Características
+✨ Características \
 Interfaz moderna y responsive - Diseño limpio que se adapta a cualquier dispositivo
 
 Gestión de órdenes - Agrega y elimina elementos del menú fácilmente
@@ -12,17 +12,19 @@ Porcentajes flexibles - Permite seleccionar diferentes porcentajes de propina
 
 Experiencia de usuario intuitiva - Interfaz fácil de usar con feedback visual
 
-🚀 Tecnologías Utilizadas
-React 19 - Biblioteca de JavaScript para interfaces de usuario
+🛠 Tecnologías Utilizadas: \
+React 19 - Biblioteca de JavaScript con hooks modernos
 
-Vite - Herramienta de build rápida para desarrollo frontend
+Vite - Build tool ultrarrápido para desarrollo
 
-Tailwind CSS - Framework de CSS utility-first
+Tailwind CSS - Framework CSS utility-first
 
-TypeScript - Tipado estático opcional (si aplica)
+Custom Hooks - Lógica de negocio reutilizable
 
-📦 Instalación
-Sigue estos pasos para ejecutar el proyecto localmente:
+useMemo - Optimización de cálculos costosos
+
+
+📦 Instalación 
 
 Clona el repositorio:
 ```
@@ -40,19 +42,14 @@ npm run dev
 Abre tu navegador y ve a:
 ```
 
-📱  Cómo Usar
+📱  Cómo Usar \
 Agregar órdenes: Selecciona items del menú y agrégalos a tu orden
 
 Ajustar cantidades: Modifica las cantidades de cada item según necesites
 
 Seleccionar propina: Elige el porcentaje de propina que deseas dejar
 
-Ver resultados: Observa cómo se calculan automáticamente:
-
-Subtotal
-
-Propina
-
-Total final
+🌐 Demo en Vivo \
+🔗 https://calculadorapropinayconsumos.netlify.app/
 
 
